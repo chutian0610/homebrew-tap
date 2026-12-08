@@ -2,8 +2,8 @@ class ClaudeCode < Formula
   desc "Anthropic's official CLI for Claude"
   homepage "https://github.com/anthropics/claude-code"
   url "https://github.com/anthropics/claude-code/releases/download/v#{version}/claude-darwin-arm64.tar.gz"
-  version "2.1.337"
-  sha256 "707bc55bcef0f89d7d91e1c8c70184154f626d75b1a35927b434d2e551bc5af8"
+  version "2.1.339"
+  sha256 "d0d1742cf53a4b8b70e8ae3804def3bea2d288807be75de570d959ca07854126"
 
   # claude-code is distributed under Anthropic's proprietary Commercial Terms
   # of Service, which incorporate the Acceptable Use Policy. This dual
@@ -16,22 +16,22 @@ class ClaudeCode < Formula
   on_macos do
     on_arm do
       url "https://github.com/anthropics/claude-code/releases/download/v#{version}/claude-darwin-arm64.tar.gz"
-      sha256 "707bc55bcef0f89d7d91e1c8c70184154f626d75b1a35927b434d2e551bc5af8"
+      sha256 "d0d1742cf53a4b8b70e8ae3804def3bea2d288807be75de570d959ca07854126"
     end
     on_intel do
       url "https://github.com/anthropics/claude-code/releases/download/v#{version}/claude-darwin-x64.tar.gz"
-      sha256 "80f058b035680512a491b2934ddfba5785a476d8d0d0d48f5d83c8f9329db795"
+      sha256 "02bfb0c0e492c441b949ee540a33660fef48bf9e3a0c2acb1f52049dd5c3c2d7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/anthropics/claude-code/releases/download/v#{version}/claude-linux-arm64.tar.gz"
-      sha256 "498350d386ee30eeb623544f96ea35f3a887c61e22c482868c4fe05e2ea20f52"
+      sha256 "1cedf4b791bdc652e4cfc251821b5678921c5101fb5adf85713b67d1d2592866"
     end
     on_intel do
       url "https://github.com/anthropics/claude-code/releases/download/v#{version}/claude-linux-x64.tar.gz"
-      sha256 "9aabbc5c3ee3c6e3bc2af573ee547ce209f6d5d763cf27096693d6da6b9bd978"
+      sha256 "49394a248b4e554e3ddf3cf7540a118bebaa89de09414bc2c0ce73329a926cab"
     end
   end
 
